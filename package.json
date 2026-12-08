@@ -17,7 +17,7 @@
     }
   },
   "peerDependencies": {
-    "vite": "^8.3.6"
+    "vite": "*"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
